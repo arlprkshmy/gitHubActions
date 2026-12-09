@@ -1,0 +1,14 @@
+name: backend application
+on: 
+   workflow_dispatch:
+jobs:
+    build-and-test-job:
+        runs-on: windows-latest
+        steps: 
+            - name: build panna pora
+              run: mvn clean install -DskipTests=true
+            - name: test panna porom
+              run: mvn test
+
+
+
